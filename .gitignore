@@ -1,0 +1,62 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Secrets & credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+*credentials*
+*secret*
+
+# Raw datasets & images
+data/raw/
+HAM10000_images_part_*/
+ham10000_images_part_*/
+HAM10000_original/
+
+# Model checkpoints & serialized models
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.safetensors
+*.joblib
+*.pkl
+results/model_artifacts/
+
+# Large feature arrays & binary prediction artifacts
+*.npz
+*.npy
+results/feature_artifacts/
+
+# Archives & temporary files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Preserved original handoff package & local archives (contain large artifacts,
+# unrelated Colab notebooks, and raw notebooks with legacy Kaggle keys)
+all files/
+archive/

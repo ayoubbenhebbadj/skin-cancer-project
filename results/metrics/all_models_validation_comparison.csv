@@ -1,0 +1,8 @@
+Model,Accuracy,Balanced Accuracy,Macro F1
+ConvNeXt-Tiny,0.8525,0.7922,0.7895
+ConvNeXt + Swin Ensemble,0.8546,0.8052,0.7804
+Swin-Tiny,0.81,0.7717,0.7132
+EfficientNet + XGBoost,0.7757,0.5429,0.5725
+Stacking,0.6948,0.5923,0.5071
+AdaBoost,0.679,0.3189,0.3515
+Random Forest,0.6804,0.2333,0.2625

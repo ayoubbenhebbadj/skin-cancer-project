@@ -1,0 +1,9 @@
+Model,Split,Accuracy,Balanced_Accuracy,Macro_F1
+SVM,Validation,74.07,55.14,53.61
+Random Forest,Validation,68.04,23.33,26.25
+XGBoost,Validation,77.57,54.29,57.25
+EfficientNet-B0 Fine-tuned,Validation,69.0,63.12,55.06
+Swin-Tiny,Validation,81.0,77.17,71.32
+ConvNeXt-Tiny,Validation,85.25,79.22,78.95
+ConvNeXt + Swin,Validation,85.46,80.52,78.04
+ConvNeXt-Tiny,Test,83.14,68.81,68.78

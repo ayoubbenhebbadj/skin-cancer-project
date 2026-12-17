@@ -1,0 +1,46 @@
+
+HAM10000 SKIN LESION CLASSIFICATION
+Website integration handoff
+
+Main model:
+- Architecture: ConvNeXt-Tiny
+- Checkpoint: best_convnext_tiny.pth
+- Task: 7-class skin lesion image classification
+
+Output class order:
+0: akiec
+1: bcc
+2: bkl
+3: df
+4: mel
+5: nv
+6: vasc
+
+Dataset:
+- HAM10000
+- 10,015 dermoscopic images
+- 7 diagnostic categories
+
+Verified image-level test results:
+- Accuracy: 83.1367%
+- Balanced accuracy: 68.8099%
+- Macro F1: 68.7799%
+
+Verified lesion-level test results:
+- Accuracy: 86.8791%
+- Balanced accuracy: 72.4279%
+- Macro F1: 73.7555%
+
+IMPORTANT:
+Read the training notebook to identify the exact:
+- Model architecture and initialization
+- Input image dimensions
+- Image resizing and cropping
+- Normalization mean and standard deviation
+- Inference transformations
+- Checkpoint loading procedure
+
+Do not invent preprocessing settings.
+Do not retrain or modify the model.
+Do not claim this system provides a medical diagnosis.
+Present predictions as experimental AI results, not medical advice.

@@ -1,0 +1,42 @@
+{
+    "dataset": "HAM10000",
+    "total_images": 10015,
+    "unique_lesions": 7470,
+    "original_image_dimensions": [
+        600,
+        450
+    ],
+    "original_image_channels": 3,
+    "classes": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "split_method": "StratifiedGroupKFold",
+    "number_of_folds": 7,
+    "random_state": 42,
+    "assignment": {
+        "test": "fold 0",
+        "validation": "fold 1",
+        "train": "remaining folds"
+    },
+    "grouping_column": "lesion_id",
+    "custom_group_used_for_splitting": false,
+    "image_source": "Original HAM10000 images",
+    "image_resize_for_audit": [
+        300,
+        225
+    ],
+    "original_images_modified": false,
+    "age_cleaning": {
+        "age_zero_treated_as_missing": true,
+        "age_missing_indicator": "age_missing",
+        "age_imputation_in_master_metadata": false
+    },
+    "exact_duplicate_pairs": 2,
+    "duplicate_handling": "Retained; verified within the same split"
+}

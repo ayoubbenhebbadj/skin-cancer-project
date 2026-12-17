@@ -1,6 +1,13 @@
+# Essential dependencies extracted from notebooks and src/
+# Versions are unpinned to avoid unconfirmed constraints; Colab runtime outputs
+# recorded: numpy 2.4.6, scikit-learn 1.6.1, torch 2.14.1, torchvision 0.29.1,
+# Pillow 13.0.0, xgboost 3.4.1. Versions of pandas, scipy, matplotlib, seaborn,
+# tqdm, and joblib were not printed in the notebook outputs.
+
 numpy
 pandas
 scikit-learn
+scipy
 torch
 torchvision
 Pillow
@@ -8,3 +15,9 @@ matplotlib
 seaborn
 tqdm
 xgboost
+joblib
+
+# Optional dependencies (dataset download and interactive notebook execution):
+# kaggle
+# jupyter
+# ipykernel
