@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+streamlit>=1.50,<2
+plotly>=5.18
+pillow>=10.0
+numpy>=1.24
+pandas>=2.0
+# Only needed for tests/ and scripts/verify_against_saved.py
+pytest>=7.0
